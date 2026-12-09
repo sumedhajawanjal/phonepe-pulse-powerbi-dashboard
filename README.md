@@ -80,7 +80,7 @@ DIVIDE([Total Amount] - [Prev Year Amount], [Prev Year Amount])
 
 **Page 2: District Analysis.** Top 10 districts by transactions, registered users and transaction amount.
 
-![Page 2](page2_districts.png)
+![Page 2](page2_insights.png)
 
 **Page 3: Business Insights.** Key findings and recommendations.
 
