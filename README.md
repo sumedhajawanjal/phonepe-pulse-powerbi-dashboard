@@ -134,5 +134,5 @@ phonepe-pulse-powerbi-dashboard/
 
 Built by **Sumedha**, B.Sc. Computer Application graduate, aspiring Data Analyst / Business Analyst.
 
-- LinkedIn: [https://www.linkedin.com/in/sumedha-jawanjal]
-- Email: [sumedhajawanjal2020@gmail.com]
+- LinkedIn: https://www.linkedin.com/in/sumedha-jawanjal
+- Email: sumedhajawanjal2020@gmail.com
