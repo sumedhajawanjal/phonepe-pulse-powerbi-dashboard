@@ -4,8 +4,6 @@ An interactive Power BI dashboard built on the PhonePe Pulse data. It shows digi
 
 I built this to practise the full analyst workflow: cleaning data, building a data model, writing DAX, designing a dashboard and turning charts into business insights.
 
-![Dashboard overview](page1_overview.png)
-
 ## Project at a glance
 
 | Item | Details |
@@ -94,7 +92,7 @@ DIVIDE([Total Amount] - [Prev Year Amount], [Prev Year Amount])
 - **States:** Maharashtra, Karnataka and Telangana lead in transactions. Maharashtra, Uttar Pradesh and Karnataka lead in registered users.
 - **Districts:** Bengaluru Urban is at the top, with Hyderabad and Pune also among the biggest hubs.
 - **Growth:** transaction amount rises every year, but YoY growth slows down, from about 290% in 2019 to about 87% in 2022. The market is growing, but at a slower speed.
-- **Transaction mix:** [add the top two transaction types and their 87% of all transactions ].
+- **Transaction mix:** [peer-ro-peer and merchant payments together make up about 87% of all transactions ].
 - **Brands:** Xiaomi leads in registered users, followed by Samsung and Vivo.
 
 Transaction amount rose from ₹1.62T in 2018 to ₹64.27T in 2022 (CAGR about 151%).
@@ -136,5 +134,5 @@ phonepe-pulse-powerbi-dashboard/
 
 Built by **Sumedha**, B.Sc. Computer Application graduate, aspiring Data Analyst / Business Analyst.
 
-- LinkedIn: [(https://www.linkedin.com/in/sumedha-jawanjal)]
+- LinkedIn: [https://www.linkedin.com/in/sumedha-jawanjal]
 - Email: [sumedhajawanjal2020@gmail.com]
