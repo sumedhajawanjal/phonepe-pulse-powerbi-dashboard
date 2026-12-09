@@ -8,7 +8,7 @@ I built this to practise the full analyst workflow: cleaning data, building a da
 
 ## Project at a glance
 
-| | |
+| Item | Details |
 |---|---|
 | **Domain** | Fintech |
 | **Tool** | Power BI Desktop (Power Query, DAX) |
